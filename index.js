@@ -8,7 +8,7 @@ const server = http.createServer((req, res) => {
   let newPath;
 
   if (reqPath === "/style.css") {
-    const fullPath = path.join(__dirname, reqPath);
+    const fullPath = path.join(__dirname, `public/${reqPath}`);
 
     fs.readFile(fullPath, (err, data) => {
       if (err) return console.log(`ERROR: ${err}`);
